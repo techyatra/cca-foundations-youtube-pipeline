@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <title>{{DECK_TITLE}}</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/black.css" id="theme" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      .reveal {
+        --cca-bg: #0d1117;
+        --cca-fg: #e6edf3;
+        --cca-muted: rgba(230, 237, 243, 0.66);
+        --cca-border: rgba(230, 237, 243, 0.12);
+
+        font-family:
+          Inter,
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          Helvetica,
+          Arial,
+          sans-serif;
+        font-size: 32px;
+        color: var(--cca-fg);
+        background-color: var(--cca-bg);
+      }
+
+      .reveal .slides section {
+        text-align: left;
+      }
+
+      .reveal code,
+      .reveal pre,
+      .hljs,
+      code.hljs {
+        font-family:
+          JetBrains Mono,
+          ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Monaco,
+          Consolas,
+          "Liberation Mono",
+          "Courier New",
+          monospace !important;
+        font-variant-ligatures: none !important;
+        font-feature-settings:
+          "calt" 0,
+          "liga" 0;
+      }
+
+      .reveal h1,
+      .reveal h2,
+      .reveal h3,
+      .reveal h4 {
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        text-transform: none;
+      }
+
+      small.muted {
+        color: var(--cca-muted);
+        font-weight: 400;
+      }
+
+      .cca-title-slide h1 {
+        font-size: 2.05em;
+        line-height: 1.06;
+      }
+
+      .cca-title-slide .subheading {
+        margin-top: 0.85em;
+        font-size: 0.92em;
+        color: var(--cca-muted);
+      }
+
+      .cca-panel {
+        border: 1px solid var(--cca-border);
+        border-radius: 14px;
+        padding: 0.9em 1em;
+        background: rgba(22, 27, 34, 0.35);
+      }
+
+      .cca-bullets {
+        margin-left: 0.15em !important;
+      }
+
+      .cca-bullets li {
+        margin: 0.55em 0;
+      }
+
+      .cca-slide-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 0.95em;
+        border-bottom: 1px solid var(--cca-border);
+        padding-bottom: 0.7em;
+      }
+
+      .cca-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid var(--cca-border);
+        border-radius: 999px;
+        padding: 8px 12px;
+        font-size: 0.62em;
+        color: rgba(230, 237, 243, 0.78);
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .cca-diagram-note,
+      .cca-quiz {
+        margin-top: 0.95em;
+        font-size: 0.75em;
+        color: rgba(230, 237, 243, 0.78);
+        line-height: 1.5;
+      }
+
+      .cca-code-pane {
+        border: 1px solid var(--cca-border);
+        border-radius: 14px;
+        overflow: hidden;
+        background: #0b0f14;
+      }
+
+      .cca-code-pane pre {
+        margin: 0;
+        padding: 0;
+        white-space: pre;
+        overflow: auto;
+        max-height: 520px;
+        box-shadow: none;
+      }
+
+      .cca-code-pane code {
+        display: block;
+        padding: 16px;
+        border-radius: 0;
+      }
+
+      .cca-code-titlebar {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        background: rgba(22, 27, 34, 0.7);
+        border-bottom: 1px solid rgba(230, 237, 243, 0.12);
+        font-size: 0.72em;
+        color: rgba(230, 237, 243, 0.78);
+        font-family:
+          JetBrains Mono,
+          ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Monaco,
+          Consolas,
+          "Liberation Mono",
+          "Courier New",
+          monospace;
+      }
+
+      .hljs-line-strong {
+        display: inline-block;
+        width: calc(100% + 16px);
+        margin-left: -8px;
+        padding-left: 8px;
+        border-left: 3px solid #58a6ff;
+        background: rgba(56, 139, 253, 0.12);
+      }
+
+      .cca-code-pane.cca-zoom pre {
+        transform-origin: left top;
+        transform: scale(1.065);
+      }
+
+      /* Fragment animation tweaks */
+      /* stylelint-disable-next-line selector-class-pattern */
+      .reveal .slides section .fragment {
+        transition-duration: 0.45s !important;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">{{SLIDE_SECTIONS}}</div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>
+      Reveal.initialize({
+        controls: true,
+        progress: true,
+        center: false,
+        hash: false,
+        history: false,
+        slideNumber: 'c/t',
+        navigationMode: 'default',
+        transition: 'fade',
+        backgroundTransition: 'fade',
+
+        fragments: true,
+        fragmentInURL: false,
+
+        autoSlideStoppable: true,
+        shuffle: false,
+        rtl: false,
+        preloadIframes: true
+      })
+
+      hljs.highlightAll()
+
+      Reveal.on('slidechanged', () => {
+        hljs.highlightAll()
+      })
+
+      /**
+       * Per-slide autoplay durations (Reveal reads `data-autoslide` in milliseconds).
+       * Press **A** in the slideshow to toggle autoplay when `data-autoslide` exists.
+       */
+      function __ccaEnableSlideTimedAutoplay(root) {
+        const sections = [...root.querySelectorAll('.slides > section')]
+        if (!sections.length) return
+        const durations = sections.map((s) => Number(s.getAttribute('data-autoslide') || 'NaN'))
+
+        sections.forEach((s, idx) => {
+          if (!Number.isFinite(durations[idx]) || durations[idx] <= 0) return
+          s.setAttribute('data-autoslide', String(Math.round(durations[idx])))
+        })
+
+        if (sections.some((s, idx) => Number.isFinite(durations[idx]) && durations[idx] > 0)) {
+          sections.forEach((s, idx) => {
+            if (!Number.isFinite(durations[idx]) || durations[idx] <= 0) {
+              /** Clear non-timed slides to avoid unintended carry-over */
+              s.removeAttribute('data-autoslide')
+            }
+          })
+        }
+
+        /** Start at first slide autoplay OFF; user presses A once to enable timings */
+        /** (Avoid surprising auto-movement during local preview.) */
+        Reveal.configure({ autoSlide: 0 })
+      }
+
+      __ccaEnableSlideTimedAutoplay(document)
+
+      /** Optional hook: emulate zoom cues for `.cca-zoom` flagged panes during fragment reveal */
+      Reveal.on('fragmentshown', (event) => {
+        const pane = event.fragment.closest ? event.fragment.closest('.cca-code-pane') : null
+        if (!pane) return
+        if (pane.getAttribute('data-zoom') !== '1') return
+        pane.classList.toggle('cca-zoom', true)
+      })
+    </script>
+  </body>
+</html>

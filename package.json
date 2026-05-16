@@ -1,0 +1,14 @@
+{
+  "name": "cca-foundations-course",
+  "private": true,
+  "description": "Local Reveal.js + highlight.js assets for offline slide previews (slides are generated as standalone HTML with CDN fallbacks).",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "node scripts/copy_frontend_vendor.js || true",
+    "copy-vendor": "node scripts/copy_frontend_vendor.js"
+  },
+  "dependencies": {
+    "highlight.js": "^11.9.0",
+    "reveal.js": "^5.1.0"
+  }
+}

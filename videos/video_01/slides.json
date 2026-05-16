@@ -1,0 +1,11 @@
+{
+  "title": "CCA-F - scaffolding",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Infrastructure placeholder slide",
+      "subheading": "Replace with lesson content - deck builder smoke only",
+      "note": "Slides content is authored per-lesson outside this scaffolding."
+    }
+  ]
+}

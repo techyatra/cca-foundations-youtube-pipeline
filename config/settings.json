@@ -1,0 +1,18 @@
+{
+  "elevenlabs_api_key": "YOUR_KEY",
+  "youtube_client_secret_path": "./config/client_secret.json",
+  "openai_api_key": "YOUR_KEY",
+  "obs_websocket_port": 4455,
+  "obs_websocket_password": "YOUR_PASSWORD",
+  "obs_executable_path": "C:/Program Files/obs-studio/bin/64bit/obs64.exe",
+  "output_resolution": "1920x1080",
+  "output_fps": 30,
+  "cursor_window_title": "Cursor",
+  "vscode_window_title": "Visual Studio Code",
+  "recordings_path": "./videos/",
+  "output_path": "./output/uploads/",
+  "zoom_obs_hotkey": "^!z",
+  "typing_terminal_hotkey": "^\u0060",
+  "typing_run_hotkey": "^Enter",
+  "font_path_windows": "C:/Windows/Fonts/arial.ttf"
+}

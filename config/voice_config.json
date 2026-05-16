@@ -1,0 +1,14 @@
+{
+  "preferred_voice_name": "Adam",
+  "voice_ids": {
+    "Adam": "YOUR_ADAM_VOICE_ID",
+    "Antoni": "YOUR_ANTONI_VOICE_ID"
+  },
+  "model_id": "eleven_turbo_v2_5",
+  "stability": 0.6,
+  "similarity_boost": 0.8,
+  "style": 0.3,
+  "speaking_rate": 0.85,
+  "use_ssml_breaks": true,
+  "default_pause_between_slides_seconds": 0.2
+}
